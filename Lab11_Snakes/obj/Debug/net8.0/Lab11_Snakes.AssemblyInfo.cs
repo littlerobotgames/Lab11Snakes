@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Lab11_Snakes")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+43554a66deb85623325bcb1e76eaeccea29d3ac5")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a82c301983b8864aefc54cf5691384ceab52ddfe")]
 [assembly: System.Reflection.AssemblyProductAttribute("Lab11_Snakes")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Lab11_Snakes")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
