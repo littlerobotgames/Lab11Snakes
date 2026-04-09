@@ -1,0 +1,15 @@
+C:\Users\User\OneDrive\Documents\ProgrammingFundamentalsSnow2025\Lab11Snakes\Lab11_Snakes\obj\Debug\net8.0\Lab11_Snakes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\OneDrive\Documents\ProgrammingFundamentalsSnow2025\Lab11Snakes\Lab11_Snakes\obj\Debug\net8.0\Lab11_Snakes.AssemblyInfoInputs.cache
+C:\Users\User\OneDrive\Documents\ProgrammingFundamentalsSnow2025\Lab11Snakes\Lab11_Snakes\obj\Debug\net8.0\Lab11_Snakes.AssemblyInfo.cs
+C:\Users\User\OneDrive\Documents\ProgrammingFundamentalsSnow2025\Lab11Snakes\Lab11_Snakes\obj\Debug\net8.0\Lab11_Snakes.csproj.CoreCompileInputs.cache
+C:\Users\User\OneDrive\Documents\ProgrammingFundamentalsSnow2025\Lab11Snakes\Lab11_Snakes\obj\Debug\net8.0\Lab11_Snakes.sourcelink.json
+C:\Users\User\OneDrive\Documents\ProgrammingFundamentalsSnow2025\Lab11Snakes\Lab11_Snakes\bin\Debug\net8.0\Lab11_Snakes.exe
+C:\Users\User\OneDrive\Documents\ProgrammingFundamentalsSnow2025\Lab11Snakes\Lab11_Snakes\bin\Debug\net8.0\Lab11_Snakes.deps.json
+C:\Users\User\OneDrive\Documents\ProgrammingFundamentalsSnow2025\Lab11Snakes\Lab11_Snakes\bin\Debug\net8.0\Lab11_Snakes.runtimeconfig.json
+C:\Users\User\OneDrive\Documents\ProgrammingFundamentalsSnow2025\Lab11Snakes\Lab11_Snakes\bin\Debug\net8.0\Lab11_Snakes.dll
+C:\Users\User\OneDrive\Documents\ProgrammingFundamentalsSnow2025\Lab11Snakes\Lab11_Snakes\bin\Debug\net8.0\Lab11_Snakes.pdb
+C:\Users\User\OneDrive\Documents\ProgrammingFundamentalsSnow2025\Lab11Snakes\Lab11_Snakes\obj\Debug\net8.0\Lab11_Snakes.dll
+C:\Users\User\OneDrive\Documents\ProgrammingFundamentalsSnow2025\Lab11Snakes\Lab11_Snakes\obj\Debug\net8.0\refint\Lab11_Snakes.dll
+C:\Users\User\OneDrive\Documents\ProgrammingFundamentalsSnow2025\Lab11Snakes\Lab11_Snakes\obj\Debug\net8.0\Lab11_Snakes.pdb
+C:\Users\User\OneDrive\Documents\ProgrammingFundamentalsSnow2025\Lab11Snakes\Lab11_Snakes\obj\Debug\net8.0\Lab11_Snakes.genruntimeconfig.cache
+C:\Users\User\OneDrive\Documents\ProgrammingFundamentalsSnow2025\Lab11Snakes\Lab11_Snakes\obj\Debug\net8.0\ref\Lab11_Snakes.dll
